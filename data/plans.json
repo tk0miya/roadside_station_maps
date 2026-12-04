@@ -4139,6 +4139,27 @@
         "checked_on": "2026-10-19"
     },
     {
+        "name": "道の駅サンピコごうつ",
+        "pref": "島根県",
+        "city": "江津市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2030年度",
+        "lat": 35.0451252,
+        "lng": 132.29894,
+        "urls": [
+            {
+                "title": "道の駅・都市公園の一体的交流・観光拠点整備事業調査 報告書",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/002006929.pdf"
+            },
+            {
+                "title": "【R7:先－16】スモールコンセッションによる道の駅・都市公園の一体的交流・観光拠点整備事業（実施主体：島根県江津市）",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/002006928.pdf"
+            }
+        ],
+        "checked_on": "2026-12-05"
+    },
+    {
         "name": "道の駅 城東",
         "pref": "岡山県",
         "city": "津山市",
@@ -4154,6 +4175,35 @@
             }
         ],
         "checked_on": "2026-10-19"
+    },
+    {
+        "name": "道の駅笠岡ベイファーム",
+        "pref": "岡山県",
+        "city": "笠岡市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2031年度",
+        "lat": 34.473317,
+        "lng": 133.500244,
+        "urls": [
+            {
+                "title": "道の駅笠岡ベイファーム再整備 基本構想を策定しました",
+                "url": "https://www.city.kasaoka.okayama.jp/soshiki/30/72548.html"
+            },
+            {
+                "title": "道の駅笠岡ベイファームリニューアル事業（サウンディング案件登録様式）",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/001899549.pdf"
+            },
+            {
+                "title": "道の駅笠岡ベイファームのリニューアルに関するサウンディング調査の実施について【結果の公表】",
+                "url": "https://www.city.kasaoka.okayama.jp/soshiki/30/69185.html"
+            },
+            {
+                "title": "道の駅笠岡ベイファーム再整備 基本構想",
+                "url": "https://www.city.kasaoka.okayama.jp/uploaded/attachment/59623.pdf"
+            }
+        ],
+        "checked_on": "2026-12-05"
     },
     {
         "name": "道の駅 井原市",
@@ -4243,6 +4293,35 @@
             }
         ],
         "checked_on": "2026-10-21"
+    },
+    {
+        "name": "道の駅ソレーネ周南",
+        "pref": "山口県",
+        "city": "周南市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2032年度中",
+        "lat": 34.07489931,
+        "lng": 131.6882042,
+        "urls": [
+            {
+                "title": "周南市道の駅ソレーネ周南の機能拡充（パーク化）に向けた取り組みについて",
+                "url": "https://www.city.shunan.lg.jp/soshiki/33/111167.html"
+            },
+            {
+                "title": "【周南】ソレーネ周南リニューアルへ 31億円、2032年度オープン目指す 選定支援業者プロポーザル",
+                "url": "https://www.shinshunan.co.jp/news/politics/shunan/202508/042884.html"
+            },
+            {
+                "title": "［周南市議会］総事業費37.6億円を想定 ソレーネ周南リニューアル、最終案示す",
+                "url": "https://www.shinshunan.co.jp/news/politics/shunan/202610/050546.html"
+            },
+            {
+                "title": "道の駅ソレーネ周南リニューアル整備・運営事業の実施方針及び要求水準書（案）の公表について",
+                "url": "https://www.city.shunan.lg.jp/soshiki/33/154203.html"
+            }
+        ],
+        "checked_on": "2026-12-05"
     },
     {
         "name": "道の駅 徳島市",
