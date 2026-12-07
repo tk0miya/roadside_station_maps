@@ -1374,7 +1374,7 @@
         "lng": 140.338474,
         "urls": [
             {
-                "title": "https://www.instagram.com/oishiiyabukimarche/",
+                "title": "おいしい矢吹マルシェ (@oishiiyabukimarche)",
                 "url": "https://www.instagram.com/oishiiyabukimarche/"
             },
             {
@@ -1382,7 +1382,7 @@
                 "url": "https://www.town.yabuki.fukushima.jp/sp/page/page007128.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 矢祭町",
@@ -1713,7 +1713,7 @@
                 "url": "https://www.nikoukei.co.jp/news/detail/473865"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 かつら",
@@ -2188,7 +2188,7 @@
                 "url": "https://www.city.yashio.lg.jp/shisei/machizukuri/hokubukyoten/mitinoeki/michinoeki-yashio.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 蓮田市",
@@ -2205,7 +2205,7 @@
                 "url": "http://www.city.hasuda.saitama.jp/toshike/machi/toshi/toshikekaku/documents/toshimasuzentai.pdf"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 吉川市",
@@ -2222,7 +2222,7 @@
                 "url": "https://www.city.yoshikawa.saitama.jp/index.cfm/23,93176,c,html/93176/20220327-082937.pdf"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 三芳町",
@@ -2230,7 +2230,7 @@
         "city": "入間郡三芳町",
         "kind": "新設",
         "status": "計画中",
-        "date": "2030年度",
+        "date": "2030",
         "lat": 35.841199,
         "lng": 139.501032,
         "urls": [
@@ -2249,9 +2249,13 @@
             {
                 "title": "赤字必至の「道の駅」削除／埼玉・三芳町議会 党提案の予算修正案可決",
                 "url": "https://jcp-sai.jp/news/17830"
+            },
+            {
+                "title": "令和８年度道の駅整備事業 住民説明会",
+                "url": "https://www.town.saitama-miyoshi.lg.jp/bousai/douro/michinoeki_setsumeikai202605.pdf"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 おがわまち",
@@ -2307,10 +2311,10 @@
         "urls": [
             {
                 "title": "松伏町道の駅整備計画について | 松伏町役場",
-                "url": "http://www.town.matsubushi.lg.jp/www/contents/1607582275848/index.html"
+                "url": "https://www.town.matsubushi.lg.jp/0000001818.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 グリーンファーム館山",
@@ -2356,7 +2360,7 @@
                 "url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/007/641/nodashisougoukeikaku230327.pdf"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 茂原市",
@@ -2381,7 +2385,7 @@
                 "url": "https://www.chibanippo.co.jp/articles/1572831"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 勝浦市",
@@ -2482,7 +2486,7 @@
                 "url": "https://travel.watch.impress.co.jp/docs/news/1327191.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-07"
     },
     {
         "name": "道の駅 一宮町",
