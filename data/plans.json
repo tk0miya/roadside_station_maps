@@ -4635,7 +4635,7 @@
         "city": "高岡郡檮原町",
         "kind": "再整備",
         "status": "計画中",
-        "date": "",
+        "date": "2029年度〜",
         "lat": 33.3883586,
         "lng": 132.9449834,
         "urls": [
@@ -4652,7 +4652,7 @@
                 "url": "https://www.kochinews.co.jp/article/detail/814827"
             }
         ],
-        "checked_on": "2026-12-09"
+        "checked_on": "2026-12-11"
     },
     {
         "name": "道の駅 大川",
