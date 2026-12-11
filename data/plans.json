@@ -4467,6 +4467,77 @@
         "checked_on": "2026-09-28"
     },
     {
+        "name": "道の駅 津田の松原",
+        "pref": "香川県",
+        "city": "さぬき市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2027年度内の冬ごろ",
+        "lat": 34.2852705,
+        "lng": 134.2532485,
+        "urls": [
+            {
+                "title": "道の駅「津田の松原」改修工事進む　飲食店や特産品販売店など整備、2027年度内に完成へ　香川・さぬき市",
+                "url": "https://news.ksb.co.jp/article/17078633"
+            },
+            {
+                "title": "道の駅津田の松原、改修は２６年度以降　さぬき市議会一般質問",
+                "url": "http://www.shikoku-np.co.jp/bl/gikai/municipality-detail.aspx?kid=20250307000158"
+            }
+        ],
+        "checked_on": "2026-12-09"
+    },
+    {
+        "name": "道の駅 土庄町",
+        "pref": "香川県",
+        "city": "小豆郡土庄町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "まちなか道の駅整備に関するアンケートへのご協力のお願い／土庄町",
+                "url": "https://www.town.tonosho.kagawa.jp/gyosei/soshiki/somu/kanzai/4277.html"
+            },
+            {
+                "title": "令和8年度 官民連携基盤整備推進調査費 第1回配分（四国地方整備局 記者発表）",
+                "url": "https://www.skr.mlit.go.jp/pres/new/i9742/0522kikaku.pdf"
+            },
+            {
+                "title": "【R7:先－１８】まちなか道の駅と廃校活用等による離島のまち再生事業調査",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/002006933.pdf"
+            }
+        ],
+        "checked_on": "2026-12-09"
+    },
+    {
+        "name": "道の駅 大洲市",
+        "pref": "愛媛県",
+        "city": "大洲市",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "長浜港内港埋立事業",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/001767782.pdf"
+            },
+            {
+                "title": "官民連携事業の推進のための地方ブロックプラットフォーム「サウンディング」案件登録様式（長浜港内港埋立事業）",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/001767780.pdf"
+            },
+            {
+                "title": "愛媛県の港町、大洲市が土地活用の基本構想（案）を策定。沿岸部の地方都市として開発のモデルケースになるか",
+                "url": "https://www.kenbiya.com/ar/ns/region/chushi/7831.html"
+            }
+        ],
+        "checked_on": "2026-12-09"
+    },
+    {
         "name": "道の駅 上島町",
         "pref": "愛媛県",
         "city": "越智郡上島町",
@@ -4505,6 +4576,31 @@
         "checked_on": "2026-01-01"
     },
     {
+        "name": "道の駅 田野駅屋",
+        "pref": "高知県",
+        "city": "安芸郡田野町",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "",
+        "lat": 33.43015487,
+        "lng": 134.0078394,
+        "urls": [
+            {
+                "title": "道の駅「田野駅屋」再整備縮小、面積３分の２ 町長「施設構成は精査中」 高知県田野町",
+                "url": "https://www.kochinews.co.jp/article/detail/979822"
+            },
+            {
+                "title": "道の駅「田野駅屋」再整備費を削除 田野町議会「説明不十分」",
+                "url": "https://www.kochinews.co.jp/article/detail/981038"
+            },
+            {
+                "title": "令和７年度第２回安芸地域アクションプランフォローアップ会議資料【資料１】進捗状況確認資料",
+                "url": "https://www.pref.kochi.lg.jp/doc/2026010900176/file_contents/file_20263183141829_1.pdf"
+            }
+        ],
+        "checked_on": "2026-12-09"
+    },
+    {
         "name": "道の駅 まきのさんの道の駅・佐川",
         "pref": "高知県",
         "city": "高岡郡佐川町",
@@ -4532,6 +4628,31 @@
             }
         ],
         "checked_on": "2026-01-01"
+    },
+    {
+        "name": "道の駅 ゆすはら",
+        "pref": "高知県",
+        "city": "高岡郡檮原町",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2029年度〜",
+        "lat": 33.3883586,
+        "lng": 132.9449834,
+        "urls": [
+            {
+                "title": "令和７年度第２回高幡地域アクションプランフォローアップ会議資料【資料２】追加・削除・拡充等（予定項目）",
+                "url": "https://www.pref.kochi.lg.jp/doc/2026010900176/file_contents/file_202631831542_1.pdf"
+            },
+            {
+                "title": "令和７年度第２回高幡地域アクションプランフォローアップ会議資料【資料１】高幡地域アクションプランの進捗状況確認資料",
+                "url": "https://www.pref.kochi.lg.jp/doc/2026010900176/file_contents/file_2026318315342_1.pdf"
+            },
+            {
+                "title": "太郎川公園再生事業 ２７年度開業延期検討 梼原町議会",
+                "url": "https://www.kochinews.co.jp/article/detail/814827"
+            }
+        ],
+        "checked_on": "2026-12-11"
     },
     {
         "name": "道の駅 大川",
@@ -4570,6 +4691,48 @@
             }
         ],
         "checked_on": "2026-01-01"
+    },
+    {
+        "name": "道の駅 宮若市",
+        "pref": "福岡県",
+        "city": "宮若市",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "【独自】福岡・宮若市に「道の駅」構想 県道21号沿い、“空白地”直鞍地区に初",
+                "url": "https://www.nishinippon.co.jp/item/1220130/"
+            },
+            {
+                "title": "みやわか議会だより 第78号",
+                "url": "https://www.city.miyawaka.lg.jp/gikai/kiji003448373/3_448373_shiryou1_5czjk7nt.pdf"
+            }
+        ],
+        "checked_on": "2026-12-09"
+    },
+    {
+        "name": "道の駅 大刀洗町",
+        "pref": "福岡県",
+        "city": "三井郡大刀洗町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "2031～2033年度",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "大刀洗町「道の駅」基本方針の策定について",
+                "url": "https://www.town.tachiarai.fukuoka.jp/kiji0032289/index.html"
+            },
+            {
+                "title": "大刀洗町「道の駅」基本方針",
+                "url": "https://www.town.tachiarai.fukuoka.jp/kiji0032289/3_2289_4469_up_ylw6pqli.pdf"
+            }
+        ],
+        "checked_on": "2026-12-09"
     },
     {
         "name": "道の駅 川崎町",
