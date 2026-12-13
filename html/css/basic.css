@@ -38,6 +38,17 @@ a.plan-map-link {
     font-size: 18px;
 }
 
+/* Stacked directly under the station counter in the same map corner; the top
+   margin is dropped so the gap between the two boxes stays 10px instead of
+   the two controls' margins adding up to 20px. Kept above the :hover rule so
+   that the more specific selector comes later. */
+a.plan-map-link {
+    display: block;
+    margin: 0 10px 10px;
+    text-decoration: none;
+    text-align: center;
+}
+
 div.share:hover,
 a.plan-map-link:hover {
     background-color: rgb(235, 235, 235);
@@ -248,16 +259,6 @@ div.station-counter-style img {
     width: 20px;
     height: 20px;
     margin-right: 5px;
-}
-
-/* Stacked directly under the station counter in the same map corner; the top
-   margin is dropped so the gap between the two boxes stays 10px instead of
-   the two controls' margins adding up to 20px. */
-a.plan-map-link {
-    display: block;
-    margin: 0 10px 10px;
-    text-decoration: none;
-    text-align: center;
 }
 
 div.login-button {
