@@ -5,6 +5,7 @@ on:
     branches: [master]
     paths:
       - "package-lock.json"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -21,8 +22,13 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
 
+      # Check out the latest master rather than the triggering commit. If master
+      # has moved on (e.g. a workflow update merged right after), a branch based
+      # on an older commit would look like it reverts workflow files, and the
+      # push gets rejected because the token lacks the `workflows` permission.
       - uses: actions/checkout@v7.0.1
         with:
+          ref: master
           persist-credentials: false
 
       - name: Set up Node.js
