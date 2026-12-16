@@ -4793,6 +4793,31 @@
         "checked_on": "2026-01-01"
     },
     {
+        "name": "道の駅 島原市",
+        "pref": "長崎県",
+        "city": "島原市",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "令和8年度 施政方針",
+                "url": "https://www.city.shimabara.lg.jp/page20840.html"
+            },
+            {
+                "title": "島原市「道の駅」基本構想（案）に対するパブリックコメントの結果について",
+                "url": "https://www.city.shimabara.lg.jp/page20867.html"
+            },
+            {
+                "title": "島原道路に「防災道の駅」 市長が意向、年度内に基本構想 長崎県島原市",
+                "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=d36334bf0ec545d18d357efffd417a2e"
+            }
+        ],
+        "checked_on": "2026-12-16"
+    },
+    {
         "name": "道の駅 251いいもりじゃがーロード",
         "pref": "長崎県",
         "city": "諫早市",
@@ -4854,6 +4879,27 @@
             }
         ],
         "checked_on": "2026-01-01"
+    },
+    {
+        "name": "道の駅 上天草さんぱーる",
+        "pref": "熊本県",
+        "city": "上天草市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "",
+        "lat": 32.57713806,
+        "lng": 130.4201417,
+        "urls": [
+            {
+                "title": "熊本の道の駅「上天草さんぱーる」一帯を再開発 〝駅舎〟建て替え、海岸に飲食の新施設 上天草市が基本計画公表",
+                "url": "https://www.kumanichi.com/articles/1382453"
+            },
+            {
+                "title": "官民連携基盤整備推進調査費 令和6年度第2回配分",
+                "url": "https://www.mlit.go.jp/report/press/content/001756004.pdf"
+            }
+        ],
+        "checked_on": "2026-12-16"
     },
     {
         "name": "道の駅 くらたけ天草戦国ミュージアム",
@@ -5011,6 +5057,23 @@
         "checked_on": "2026-09-28"
     },
     {
+        "name": "道の駅 豊後高田市",
+        "pref": "大分県",
+        "city": "豊後高田市",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "豊後高田市の26年度当初予算案、総額184億2149万円　道の駅整備事業に６億9991万円",
+                "url": "https://www.oita-press.co.jp/1010000000/2026/02/17/JDC2026021701679"
+            }
+        ],
+        "checked_on": "2026-12-16"
+    },
+    {
         "name": "道の駅 うさ",
         "pref": "大分県",
         "city": "宇佐市",
@@ -5032,6 +5095,27 @@
         "checked_on": "2026-11-30"
     },
     {
+        "name": "道の駅 フェニックス",
+        "pref": "宮崎県",
+        "city": "宮崎市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "",
+        "lat": 31.7689827,
+        "lng": 131.4784246,
+        "urls": [
+            {
+                "title": "発表事項１ 道の駅フェニックス再整備に向けた第2回サウンディング調査",
+                "url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/6/4/0/3/_/____.pdf"
+            },
+            {
+                "title": "宮崎市道の駅フェニックス個別施設計画",
+                "url": "https://www.city.miyazaki.miyazaki.jp/fs/8/6/8/6/2/5/_/523200.pdf"
+            }
+        ],
+        "checked_on": "2026-12-16"
+    },
+    {
         "name": "道の駅 田野",
         "pref": "宮崎県",
         "city": "宮崎市",
@@ -5048,9 +5132,13 @@
             {
                 "title": "道の駅 田野",
                 "url": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/409256.html"
+            },
+            {
+                "title": "「道の駅田野移転整備基本計画」基づく 公募条件設定等に向けたサウンディング型市場調査 結果概要",
+                "url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/6/4/7/7/_/____________6__.pdf"
             }
         ],
-        "checked_on": "2026-10-21"
+        "checked_on": "2026-12-16"
     },
     {
         "name": "道の駅 きたごう",
@@ -5095,6 +5183,23 @@
         "checked_on": "2026-10-21"
     },
     {
+        "name": "道の駅 五ヶ瀬町",
+        "pref": "宮崎県",
+        "city": "西臼杵郡五ヶ瀬町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "“地域活性化へ”官民連携基盤整備の支援事業を決定",
+                "url": "https://www.mlit.go.jp/report/press/content/001910959.pdf"
+            }
+        ],
+        "checked_on": "2026-12-16"
+    },
+    {
         "name": "道の駅 サンセット牛之浜景勝地",
         "pref": "鹿児島県",
         "city": "阿久根市",
@@ -5116,7 +5221,7 @@
         "checked_on": "2026-10-26"
     },
     {
-        "name": "道の駅 出水市",
+        "name": "道の駅 ツルの里いずみ",
         "pref": "鹿児島県",
         "city": "出水市",
         "kind": "新設",
@@ -5136,9 +5241,30 @@
             {
                 "title": "（仮称）道の駅「出水」を整備しています！",
                 "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_010626.html"
+            },
+            {
+                "title": "道の駅の名称が決定！道の駅「ツルの里いずみ」",
+                "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_012768.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-16"
+    },
+    {
+        "name": "道の駅 いぶすき",
+        "pref": "鹿児島県",
+        "city": "指宿市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2028夏",
+        "lat": 31.3022146,
+        "lng": 130.5900439,
+        "urls": [
+            {
+                "title": "【鹿児島】｢道の駅いぶすき｣を改装 2028年夏に開業へ！",
+                "url": "https://sasatto.jp/plus/entry-10413.html"
+            }
+        ],
+        "checked_on": "2026-12-16"
     },
     {
         "name": "道の駅 南種子町",
@@ -5220,8 +5346,12 @@
             {
                 "title": "もとぶオアシス9月着工 大浜に道の駅、28年度開始へ 沖縄",
                 "url": "https://ryukyushimpo.jp/national/entry-5366680.html"
+            },
+            {
+                "title": "総事業費18億円「もとぶオアシス」が着工　28年度の開業目指す　沖縄・本部町",
+                "url": "https://ryukyushimpo.jp/region/entry-5518656.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-16"
     }
 ]
