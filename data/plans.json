@@ -52,7 +52,7 @@
                 "url": "https://www.hokkaido-airports.com/rd_corporate/pdf/business_plan2020-2024.pdf"
             }
         ],
-        "checked_on": "2026-10-05"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 275つきがた",
@@ -791,7 +791,7 @@
         "city": "白石市",
         "kind": "新設",
         "status": "計画中",
-        "date": "2027-07",
+        "date": "2028-04",
         "lat": 37.9773956,
         "lng": 140.613047,
         "urls": [
@@ -818,9 +818,13 @@
             {
                 "title": "「道の駅しろいし」予定地で起工式 隣接する東北道スマートICも 宮城・白石 | 河北新報オンライン",
                 "url": "https://kahoku.news/articles/20251029khn000042.html"
+            },
+            {
+                "title": "（仮称）道の駅しろいしＺＡＯの開業時期について",
+                "url": "https://www.city.shiroishi.miyagi.jp/soshiki/43/41760.html"
             }
         ],
-        "checked_on": "2026-11-02"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 栗原市",
@@ -3918,7 +3922,7 @@
                 "url": "https://project.nikkeibp.co.jp/atclppp/PPP/news/122702723/"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅こんだ温泉ぬくもりの郷",
@@ -4405,7 +4409,7 @@
                 "url": "https://www.topics.or.jp/articles/-/325644"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 箸蔵",
@@ -4443,7 +4447,7 @@
                 "url": "https://project.nikkeibp.co.jp/atclppp/PPP/news/012004054/"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 観音寺市",
@@ -4464,7 +4468,7 @@
                 "url": "https://news.ksb.co.jp/article/15801489"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 津田の松原",
@@ -4765,7 +4769,7 @@
                 "url": "https://www.town-kawasaki.com/important/352288"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 かみみね",
@@ -4828,7 +4832,7 @@
                 "url": "https://www.city.yatsushiro.lg.jp/kiji00323699/index.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 あらお",
@@ -5008,7 +5012,7 @@
                 "url": "https://www.city.tsukumi.oita.jp/uploaded/life/21382_45492_misc.pdf"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 うさ",
@@ -5138,7 +5142,7 @@
                 "url": "https://www.city.kagoshima-izumi.lg.jp/page/page_010626.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     },
     {
         "name": "道の駅 南種子町",
@@ -5222,6 +5226,6 @@
                 "url": "https://ryukyushimpo.jp/national/entry-5366680.html"
             }
         ],
-        "checked_on": "2026-09-28"
+        "checked_on": "2026-12-17"
     }
 ]
