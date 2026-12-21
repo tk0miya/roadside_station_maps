@@ -53,7 +53,7 @@
         "@testing-library/react": "^16.3.3",
         "@types/cheerio": "^1.0.0",
         "@types/google.maps": "^3.67.1",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "esbuild": "^0.28.2",
