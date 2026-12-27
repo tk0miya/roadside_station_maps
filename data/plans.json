@@ -2414,7 +2414,7 @@
         "city": "八千代市",
         "kind": "再整備",
         "status": "計画中",
-        "date": "2026年度",
+        "date": "2027",
         "lat": 35.7584154,
         "lng": 140.1067486,
         "urls": [
@@ -2429,9 +2429,13 @@
             {
                 "title": "令和６年度第１回八千代市農業イノベーション計画協議会次第",
                 "url": "https://www.city.yachiyo.lg.jp/uploaded/attachment/32829.pdf"
+            },
+            {
+                "title": "道の駅やちよ・八千代ふるさとステーション拡張等工事の工期延長について",
+                "url": "https://www.city.yachiyo.lg.jp/site/michinoeki-yachiyo/89780.html"
             }
         ],
-        "checked_on": "2026-11-04"
+        "checked_on": "2026-12-27"
     },
     {
         "name": "道の駅 富津市",
