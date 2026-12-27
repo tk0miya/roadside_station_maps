@@ -8,6 +8,7 @@ import { createStorage, type Storage } from '../storage';
 import type { StationsGeoJSON } from '../types/geojson';
 import type { MapMode } from '../types/station-map';
 import { useRouteModeShortcut } from '../use-route-mode-shortcut';
+import { useStyleShortcut } from '../use-style-shortcut';
 import { InfoWindow } from './InfoWindow';
 import { LoginButton } from './LoginButton';
 import { Markers } from './Markers';
@@ -153,6 +154,13 @@ export function RoadStationMap() {
     };
 
     const openStation = mode === 'normal' ? (selectedStops[0] ?? null) : null;
+
+    useStyleShortcut({
+        map,
+        openStation,
+        storage,
+        onStyleChange: () => setStyleVersion((v) => v + 1),
+    });
 
     return (
         <>

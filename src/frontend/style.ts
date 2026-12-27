@@ -16,9 +16,16 @@ export function changeStyle(storage: Storage, stationId: string): number {
     if (current >= MAX_STYLE_ID) {
         return resetStyle(storage, stationId);
     }
-    const next = current + 1;
-    storage.setItem(stationId, next.toString());
-    return next;
+    return setStyle(storage, stationId, current + 1);
+}
+
+// Style 0 is the absence of a record, so setting it removes the stored one.
+export function setStyle(storage: Storage, stationId: string, styleId: number): number {
+    if (styleId === 0) {
+        return resetStyle(storage, stationId);
+    }
+    storage.setItem(stationId, styleId.toString());
+    return styleId;
 }
 
 export function resetStyle(storage: Storage, stationId: string): number {
