@@ -39,6 +39,14 @@ export function changeStyle(map: GoogleMap, feature: Feature, storage: Storage):
     map.data.overrideStyle(feature, styleOptionsFor(newStyleId));
 }
 
+// Store the given style id for the feature's station and apply its icon to the
+// map's data layer.
+export function setStyle(map: GoogleMap, feature: Feature, storage: Storage, styleId: number): void {
+    const stationId = feature.getProperty('stationId') as string;
+    const newStyleId = style.setStyle(storage, stationId, styleId);
+    map.data.overrideStyle(feature, styleOptionsFor(newStyleId));
+}
+
 // Clear the stored style id for the feature's station and restore the
 // default icon on the map's data layer.
 export function resetStyle(map: GoogleMap, feature: Feature, storage: Storage): void {

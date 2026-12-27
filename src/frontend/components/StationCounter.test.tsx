@@ -36,6 +36,28 @@ describe('StationCounter', () => {
         });
     });
 
+    it('tells which number key sets each style', async () => {
+        setupGoogleMapsMock();
+        const mockMap = createMockMap();
+
+        render(
+            <StationCounter
+                storage={new MemoryStorage()}
+                stations={createMockStations(1)}
+                styleVersion={0}
+                map={mockMap}
+            />
+        );
+
+        const [counterElement] = mockMap.controls[7].getArray() as HTMLElement[];
+        await waitFor(() => {
+            const titles = Array.from(counterElement.querySelectorAll<HTMLElement>('.station-counter-style')).map(
+                (row) => row.title
+            );
+            expect(titles.map((title) => title.match(/\d/)?.[0])).toEqual(['1', '2', '3', '4', '5']);
+        });
+    });
+
     it('does not register a control when map is null', () => {
         const storage = new MemoryStorage();
         const mockStations = createMockStations(100);

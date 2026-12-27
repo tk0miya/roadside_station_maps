@@ -74,8 +74,13 @@ export function StationCounter({ storage, stations, styleVersion: _styleVersion,
         contentRootRef.current.render(
             <div>
                 {MARKER_ICONS.map((icon, styleId) => (
-                    // biome-ignore lint/suspicious/noArrayIndexKey: the index is the styleId, a stable identifier
-                    <div key={styleId} className="station-counter-style">
+                    <div
+                        // biome-ignore lint/suspicious/noArrayIndexKey: the index is the styleId, a stable identifier
+                        key={styleId}
+                        className="station-counter-style"
+                        // The keys useStyleShortcut answers to.
+                        title={`駅を選んで ${styleId + 1} キーを押すと、この色になります`}
+                    >
                         <img src={icon} alt="" />
                         <span>{counts[styleId]}</span>
                     </div>

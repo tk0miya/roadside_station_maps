@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { MemoryStorage } from './storage';
-import { changeStyle, entries, getStyle, resetStyle } from './style';
+import { changeStyle, entries, getStyle, resetStyle, setStyle } from './style';
 
 describe('getStyle', () => {
     it('should return 0 when no style is stored', () => {
@@ -47,6 +47,23 @@ describe('changeStyle', () => {
 
         expect(changeStyle(storage, '004')).toBe(1);
         expect(storage.getItem('004')).toBe('1');
+    });
+});
+
+describe('setStyle', () => {
+    it('should store the given style', () => {
+        const storage = new MemoryStorage();
+
+        expect(setStyle(storage, '001', 3)).toBe(3);
+        expect(storage.getItem('001')).toBe('3');
+    });
+
+    it('should remove stored style when set to 0', () => {
+        const storage = new MemoryStorage();
+        storage.setItem('001', '3');
+
+        expect(setStyle(storage, '001', 0)).toBe(0);
+        expect(storage.getItem('001')).toBeNull();
     });
 });
 
