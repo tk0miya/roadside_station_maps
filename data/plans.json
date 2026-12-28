@@ -17,27 +17,6 @@
         "checked_on": "2026-11-30"
     },
     {
-        "name": "道の駅 しらぬか恋問",
-        "pref": "北海道",
-        "city": "釧路市",
-        "kind": "再整備",
-        "status": "開業",
-        "date": "2025-04-29",
-        "lat": 42.9927611,
-        "lng": 144.1986848,
-        "urls": [
-            {
-                "title": "https://www.town.shiranuka.lg.jp/section/gikai/h8v21a000000dlyc.html",
-                "url": "https://www.town.shiranuka.lg.jp/section/gikai/h8v21a000000dlyc.html"
-            },
-            {
-                "title": "道の駅「恋問」本格着工へ ２５年４月オープン目指す【白糠】 – 釧路新聞電子版",
-                "url": "https://kushironews.jp/2023/06/15/433410/"
-            }
-        ],
-        "checked_on": "2026-01-01"
-    },
-    {
         "name": "道の駅 稚内空港",
         "pref": "北海道",
         "city": "稚内市",
@@ -53,31 +32,6 @@
             }
         ],
         "checked_on": "2026-12-17"
-    },
-    {
-        "name": "道の駅 275つきがた",
-        "pref": "北海道",
-        "city": "石狩郡当別町",
-        "kind": "新設",
-        "status": "開業",
-        "date": "2024-09-01",
-        "lat": 43.3411712,
-        "lng": 141.6802887,
-        "urls": [
-            {
-                "title": "http://www.town.tsukigata.hokkaido.jp/7480.htm",
-                "url": "http://www.town.tsukigata.hokkaido.jp/7480.htm"
-            },
-            {
-                "title": "http://www.town.tsukigata.hokkaido.jp/7613.htm",
-                "url": "http://www.town.tsukigata.hokkaido.jp/7613.htm"
-            },
-            {
-                "title": "https://www.hokkaido-np.co.jp/article/876047/",
-                "url": "https://www.hokkaido-np.co.jp/article/876047/"
-            }
-        ],
-        "checked_on": "2026-01-01"
     },
     {
         "name": "道の駅 YOU・遊・もり",
@@ -238,30 +192,9 @@
         "checked_on": "2026-10-21"
     },
     {
-        "name": "道の駅 仁木町",
-        "pref": "北海道",
-        "city": "余市郡仁木町",
-        "kind": "新設",
-        "status": "計画中",
-        "date": "",
-        "lat": null,
-        "lng": null,
-        "urls": [
-            {
-                "title": "農村公園フルーツパークにき再構築事業基本構想",
-                "url": "https://www.town.niki.hokkaido.jp/mobile/section/sangyouka/btsphm00000036j2-att/btsphm00000036s3.pdf"
-            },
-            {
-                "title": "どうなるの？後志の道の駅整備／新設プロジェクトまとめ",
-                "url": "https://e-kensin.net/n/n5b59e170aca4"
-            }
-        ],
-        "checked_on": "2026-10-26"
-    },
-    {
         "name": "道の駅 ふるびら",
         "pref": "北海道",
-        "city": "余市郡余市町",
+        "city": "古平郡古平町",
         "kind": "新設",
         "status": "開業",
         "date": "2025-04-15",
@@ -281,7 +214,28 @@
                 "url": "https://www.hokkaido-np.co.jp/article/837836/"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
+    },
+    {
+        "name": "道の駅 仁木町",
+        "pref": "北海道",
+        "city": "余市郡仁木町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "農村公園フルーツパークにき再構築事業基本構想",
+                "url": "https://www.town.niki.hokkaido.jp/mobile/section/sangyouka/btsphm00000036j2-att/btsphm00000036s3.pdf"
+            },
+            {
+                "title": "どうなるの？後志の道の駅整備／新設プロジェクトまとめ",
+                "url": "https://e-kensin.net/n/n5b59e170aca4"
+            }
+        ],
+        "checked_on": "2026-10-26"
     },
     {
         "name": "道の駅 よいち",
@@ -315,6 +269,31 @@
             }
         ],
         "checked_on": "2026-12-21"
+    },
+    {
+        "name": "道の駅 275つきがた",
+        "pref": "北海道",
+        "city": "樺戸郡月形町",
+        "kind": "新設",
+        "status": "開業",
+        "date": "2024-09-01",
+        "lat": 43.3411712,
+        "lng": 141.6802887,
+        "urls": [
+            {
+                "title": "http://www.town.tsukigata.hokkaido.jp/7480.htm",
+                "url": "http://www.town.tsukigata.hokkaido.jp/7480.htm"
+            },
+            {
+                "title": "http://www.town.tsukigata.hokkaido.jp/7613.htm",
+                "url": "http://www.town.tsukigata.hokkaido.jp/7613.htm"
+            },
+            {
+                "title": "https://www.hokkaido-np.co.jp/article/876047/",
+                "url": "https://www.hokkaido-np.co.jp/article/876047/"
+            }
+        ],
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 つるぬま",
@@ -502,37 +481,25 @@
         "checked_on": "2026-11-02"
     },
     {
-        "name": "道の駅 十和田湖",
-        "pref": "青森県",
-        "city": "十和田市",
-        "kind": "新設",
+        "name": "道の駅 しらぬか恋問",
+        "pref": "北海道",
+        "city": "白糠郡白糠町",
+        "kind": "再整備",
         "status": "開業",
-        "date": "2024-10-12",
-        "lat": 40.4174083,
-        "lng": 140.8581389,
+        "date": "2025-04-29",
+        "lat": 42.9927611,
+        "lng": 144.1986848,
         "urls": [
             {
-                "title": "https://www.town.kosaka.akita.jp/machinososhiki/kensetsuka/kensetsuhan/2237.html",
-                "url": "https://www.town.kosaka.akita.jp/machinososhiki/kensetsuka/kensetsuhan/2237.html"
+                "title": "https://www.town.shiranuka.lg.jp/section/gikai/h8v21a000000dlyc.html",
+                "url": "https://www.town.shiranuka.lg.jp/section/gikai/h8v21a000000dlyc.html"
             },
             {
-                "title": "広報小坂 P3 和井内エリア鳥瞰図",
-                "url": "https://www.town.kosaka.akita.jp/material/files/group/1/r201koho3.pdf"
-            },
-            {
-                "title": "https://www3.nhk.or.jp/lnews/akita/20230607/6010017802.html",
-                "url": "https://www3.nhk.or.jp/lnews/akita/20230607/6010017802.html"
-            },
-            {
-                "title": "https://www.hokuroku.co.jp/pages/51/detail=1/b_id=967/r_id=7172/",
-                "url": "https://www.hokuroku.co.jp/pages/51/detail=1/b_id=967/r_id=7172/"
-            },
-            {
-                "title": "https://www3.nhk.or.jp/lnews/akita/20240424/6010020902.html",
-                "url": "https://www3.nhk.or.jp/lnews/akita/20240424/6010020902.html"
+                "title": "道の駅「恋問」本格着工へ ２５年４月オープン目指す【白糠】 – 釧路新聞電子版",
+                "url": "https://kushironews.jp/2023/06/15/433410/"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 むつ市",
@@ -579,7 +546,7 @@
     {
         "name": "道の駅 もりおか渋民",
         "pref": "岩手県",
-        "city": "滝沢市",
+        "city": "盛岡市",
         "kind": "新設",
         "status": "開業",
         "date": "2025-04-26",
@@ -603,29 +570,12 @@
                 "url": "https://newsdig.tbs.co.jp/articles/-/736641?display=1"
             }
         ],
-        "checked_on": "2026-01-01"
-    },
-    {
-        "name": "道の駅 矢巾町",
-        "pref": "岩手県",
-        "city": "紫波郡矢巾町",
-        "kind": "新設",
-        "status": "計画中",
-        "date": "",
-        "lat": 39.6186572,
-        "lng": 141.1356631,
-        "urls": [
-            {
-                "title": "矢巾町都市計画マスタープラン 平成30年10月(令和6年3月一部改定)",
-                "url": "https://www.town.yahaba.iwate.jp/yahabatown/002_mirai/toshimp_r0603_all.pdf"
-            }
-        ],
-        "checked_on": "2026-11-02"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 だいとう",
         "pref": "岩手県",
-        "city": "西磐井郡平泉町",
+        "city": "一関市",
         "kind": "新設",
         "status": "開業",
         "date": "2025-04-17",
@@ -645,7 +595,24 @@
                 "url": "https://www.iwate-np.co.jp/article/2024/6/16/164734"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
+    },
+    {
+        "name": "道の駅 矢巾町",
+        "pref": "岩手県",
+        "city": "紫波郡矢巾町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": 39.6186572,
+        "lng": 141.1356631,
+        "urls": [
+            {
+                "title": "矢巾町都市計画マスタープラン 平成30年10月(令和6年3月一部改定)",
+                "url": "https://www.town.yahaba.iwate.jp/yahabatown/002_mirai/toshimp_r0603_all.pdf"
+            }
+        ],
+        "checked_on": "2026-11-02"
     },
     {
         "name": "道の駅 ふなこし",
@@ -886,31 +853,6 @@
         "checked_on": "2026-11-02"
     },
     {
-        "name": "道の駅 やまがた蔵王",
-        "pref": "宮城県",
-        "city": "刈田郡蔵王町",
-        "kind": "新設",
-        "status": "開業",
-        "date": "2023-12-03",
-        "lat": 38.1898258,
-        "lng": 140.3115286,
-        "urls": [
-            {
-                "title": "道の駅整備事業",
-                "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/seisaku/1009687/index.html"
-            },
-            {
-                "title": "山形市道の駅整備構想を策定しました",
-                "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/keikaku/1008370/1002617.html"
-            },
-            {
-                "title": "https://www.yamacomi.com/10334.html",
-                "url": "https://www.yamacomi.com/10334.html"
-            }
-        ],
-        "checked_on": "2026-01-01"
-    },
-    {
         "name": "道の駅 蔵王町",
         "pref": "宮城県",
         "city": "刈田郡蔵王町",
@@ -1041,6 +983,39 @@
         "checked_on": "2026-10-21"
     },
     {
+        "name": "道の駅 十和田湖",
+        "pref": "秋田県",
+        "city": "鹿角郡小坂町",
+        "kind": "新設",
+        "status": "開業",
+        "date": "2024-10-12",
+        "lat": 40.4174083,
+        "lng": 140.8581389,
+        "urls": [
+            {
+                "title": "https://www.town.kosaka.akita.jp/machinososhiki/kensetsuka/kensetsuhan/2237.html",
+                "url": "https://www.town.kosaka.akita.jp/machinososhiki/kensetsuka/kensetsuhan/2237.html"
+            },
+            {
+                "title": "広報小坂 P3 和井内エリア鳥瞰図",
+                "url": "https://www.town.kosaka.akita.jp/material/files/group/1/r201koho3.pdf"
+            },
+            {
+                "title": "https://www3.nhk.or.jp/lnews/akita/20230607/6010017802.html",
+                "url": "https://www3.nhk.or.jp/lnews/akita/20230607/6010017802.html"
+            },
+            {
+                "title": "https://www.hokuroku.co.jp/pages/51/detail=1/b_id=967/r_id=7172/",
+                "url": "https://www.hokuroku.co.jp/pages/51/detail=1/b_id=967/r_id=7172/"
+            },
+            {
+                "title": "https://www3.nhk.or.jp/lnews/akita/20240424/6010020902.html",
+                "url": "https://www3.nhk.or.jp/lnews/akita/20240424/6010020902.html"
+            }
+        ],
+        "checked_on": "2026-12-28"
+    },
+    {
         "name": "道の駅 はちもり",
         "pref": "秋田県",
         "city": "山本郡八峰町",
@@ -1064,6 +1039,31 @@
             }
         ],
         "checked_on": "2026-11-09"
+    },
+    {
+        "name": "道の駅 やまがた蔵王",
+        "pref": "山形県",
+        "city": "山形市",
+        "kind": "新設",
+        "status": "開業",
+        "date": "2023-12-03",
+        "lat": 38.1898258,
+        "lng": 140.3115286,
+        "urls": [
+            {
+                "title": "道の駅整備事業",
+                "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/seisaku/1009687/index.html"
+            },
+            {
+                "title": "山形市道の駅整備構想を策定しました",
+                "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/keikaku/1008370/1002617.html"
+            },
+            {
+                "title": "https://www.yamacomi.com/10334.html",
+                "url": "https://www.yamacomi.com/10334.html"
+            }
+        ],
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 山形中央IC",
@@ -1133,6 +1133,35 @@
         "checked_on": "2026-11-09"
     },
     {
+        "name": "道の駅 新庄エコロジーガーデン原蚕の杜",
+        "pref": "山形県",
+        "city": "新庄市",
+        "kind": "新設",
+        "status": "開業",
+        "date": "2025-12-14",
+        "lat": 38.7816435,
+        "lng": 140.3105427,
+        "urls": [
+            {
+                "title": "エコロジーガーデン周辺「道の駅」整備計画の策定について - 新庄市",
+                "url": "https://www.city.shinjo.yamagata.jp/s012/160/20220530131719.html"
+            },
+            {
+                "title": "都市再生整備計画を推進しております。 - 新庄市",
+                "url": "https://www.city.shinjo.yamagata.jp/s012/050/030/20230331140116.html"
+            },
+            {
+                "title": "道の駅「新庄エコロジーガーデン原蚕の杜」ロゴマーク募集 | 公募/コンテスト/コンペ情報なら「Koubo」",
+                "url": "https://koubo.jp/contest/250218"
+            },
+            {
+                "title": "https://www.yamagata-np.jp/news/202506/14/kj_2025061400330.php",
+                "url": "https://www.yamagata-np.jp/news/202506/14/kj_2025061400330.php"
+            }
+        ],
+        "checked_on": "2026-12-28"
+    },
+    {
         "name": "道の駅 むらやま",
         "pref": "山形県",
         "city": "村山市",
@@ -1199,35 +1228,6 @@
             {
                 "title": "https://mogami-portal.net/?news=%E9%81%93%E3%81%AE%E9%A7%85%E3%80%8C%E3%82%82%E3%81%8C%E3%81%BF%E3%80%8D%E3%81%AE%E6%84%9B%E7%A7%B0%E5%8B%9F%E9%9B%86",
                 "url": "https://mogami-portal.net/?news=%E9%81%93%E3%81%AE%E9%A7%85%E3%80%8C%E3%82%82%E3%81%8C%E3%81%BF%E3%80%8D%E3%81%AE%E6%84%9B%E7%A7%B0%E5%8B%9F%E9%9B%86"
-            }
-        ],
-        "checked_on": "2026-01-01"
-    },
-    {
-        "name": "道の駅 新庄エコロジーガーデン原蚕の杜",
-        "pref": "山形県",
-        "city": "最上郡舟形町",
-        "kind": "新設",
-        "status": "開業",
-        "date": "2025-12-14",
-        "lat": 38.7816435,
-        "lng": 140.3105427,
-        "urls": [
-            {
-                "title": "エコロジーガーデン周辺「道の駅」整備計画の策定について - 新庄市",
-                "url": "https://www.city.shinjo.yamagata.jp/s012/160/20220530131719.html"
-            },
-            {
-                "title": "都市再生整備計画を推進しております。 - 新庄市",
-                "url": "https://www.city.shinjo.yamagata.jp/s012/050/030/20230331140116.html"
-            },
-            {
-                "title": "道の駅「新庄エコロジーガーデン原蚕の杜」ロゴマーク募集 | 公募/コンテスト/コンペ情報なら「Koubo」",
-                "url": "https://koubo.jp/contest/250218"
-            },
-            {
-                "title": "https://www.yamagata-np.jp/news/202506/14/kj_2025061400330.php",
-                "url": "https://www.yamagata-np.jp/news/202506/14/kj_2025061400330.php"
             }
         ],
         "checked_on": "2026-01-01"
@@ -3007,7 +3007,7 @@
     {
         "name": "道の駅 にしじま和紙の里 かみすきパーク",
         "pref": "山梨県",
-        "city": "西八代郡市川三郷町",
+        "city": "南巨摩郡身延町",
         "kind": "新設",
         "status": "開業",
         "date": "2025-04-18",
@@ -3031,7 +3031,7 @@
                 "url": "https://www3.nhk.or.jp/lnews/kofu/20240906/1040024443.html"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 山中湖村",
@@ -3107,7 +3107,7 @@
     {
         "name": "道の駅 八千穂高原",
         "pref": "長野県",
-        "city": "南佐久郡小海町",
+        "city": "南佐久郡佐久穂町",
         "kind": "新設",
         "status": "開業",
         "date": "2024-09-27",
@@ -3123,7 +3123,7 @@
                 "url": "https://www.mlit.go.jp/report/press/content/001723428.pdf"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 和田宿ステーション",
@@ -3962,30 +3962,9 @@
         "checked_on": "2026-11-11"
     },
     {
-        "name": "道の駅 針T・R・S",
-        "pref": "奈良県",
-        "city": "奈良市",
-        "kind": "再整備",
-        "status": "計画中",
-        "date": "2030年度",
-        "lat": 34.610429,
-        "lng": 135.963208,
-        "urls": [
-            {
-                "title": "奈良市の名阪国道「道の駅針T・R・S(テラス)」再整備、「イオンモール」が優先交渉権者に　30年度の供用開始目指す",
-                "url": "https://www.nara-np.co.jp/news/20241019212302.html"
-            },
-            {
-                "title": "針テラス「南館」を新施設に建て替えへ　奈良市が来年度以降に解体　産直や飲食機能整備",
-                "url": "https://www.nara-np.co.jp/news/20260602210420.html"
-            }
-        ],
-        "checked_on": "2026-10-21"
-    },
-    {
         "name": "道の駅 クロスウェイなかまち",
         "pref": "奈良県",
-        "city": "大和郡山市",
+        "city": "奈良市",
         "kind": "新設",
         "status": "開業",
         "date": "2024-11-30",
@@ -4013,7 +3992,28 @@
                 "url": "https://michi-no-eki-crosswaynakamachi.pref.nara.jp/2024/03/26/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E5%BB%B6%E6%9C%9F%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
+    },
+    {
+        "name": "道の駅 針T・R・S",
+        "pref": "奈良県",
+        "city": "奈良市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2030年度",
+        "lat": 34.610429,
+        "lng": 135.963208,
+        "urls": [
+            {
+                "title": "奈良市の名阪国道「道の駅針T・R・S(テラス)」再整備、「イオンモール」が優先交渉権者に　30年度の供用開始目指す",
+                "url": "https://www.nara-np.co.jp/news/20241019212302.html"
+            },
+            {
+                "title": "針テラス「南館」を新施設に建て替えへ　奈良市が来年度以降に解体　産直や飲食機能整備",
+                "url": "https://www.nara-np.co.jp/news/20260602210420.html"
+            }
+        ],
+        "checked_on": "2026-10-21"
     },
     {
         "name": "道の駅 生駒市",
@@ -4843,6 +4843,31 @@
         "checked_on": "2026-01-01"
     },
     {
+        "name": "道の駅 ふれあいセンターいずみ",
+        "pref": "熊本県",
+        "city": "八代市",
+        "kind": "新設",
+        "status": "開業",
+        "date": "2024-04-20",
+        "lat": 32.5730431,
+        "lng": 130.7961861,
+        "urls": [
+            {
+                "title": "http://www.yatsushiro.org/VOICES/CGI/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=2,3&KGTP=1,2&TITL_SUBT=%97%DF%98a%81@%82R%94N%82P%82Q%8C%8E%92%E8%97%E1%89%EF%81%7C12%8C%8E09%93%FA-04%8D%86&KGNO=203&FINO=889",
+                "url": "http://www.yatsushiro.org/VOICES/CGI/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=2,3&KGTP=1,2&TITL_SUBT=%97%DF%98a%81@%82R%94N%82P%82Q%8C%8E%92%E8%97%E1%89%EF%81%7C12%8C%8E09%93%FA-04%8D%86&KGNO=203&FINO=889"
+            },
+            {
+                "title": "令和5年9月定例会 / 市議会TOP / 熊本県八代市",
+                "url": "https://www.city.yatsushiro.lg.jp/gikai/kiji00320732/index.html"
+            },
+            {
+                "title": "https://fureai-izumi.com/news/592/",
+                "url": "https://fureai-izumi.com/news/592/"
+            }
+        ],
+        "checked_on": "2026-12-28"
+    },
+    {
         "name": "道の駅 坂本",
         "pref": "熊本県",
         "city": "八代市",
@@ -4937,31 +4962,6 @@
             }
         ],
         "checked_on": "2026-11-11"
-    },
-    {
-        "name": "道の駅 ふれあいセンターいずみ",
-        "pref": "熊本県",
-        "city": "下益城郡美里町",
-        "kind": "新設",
-        "status": "開業",
-        "date": "2024-04-20",
-        "lat": 32.5730431,
-        "lng": 130.7961861,
-        "urls": [
-            {
-                "title": "http://www.yatsushiro.org/VOICES/CGI/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=2,3&KGTP=1,2&TITL_SUBT=%97%DF%98a%81@%82R%94N%82P%82Q%8C%8E%92%E8%97%E1%89%EF%81%7C12%8C%8E09%93%FA-04%8D%86&KGNO=203&FINO=889",
-                "url": "http://www.yatsushiro.org/VOICES/CGI/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=2,3&KGTP=1,2&TITL_SUBT=%97%DF%98a%81@%82R%94N%82P%82Q%8C%8E%92%E8%97%E1%89%EF%81%7C12%8C%8E09%93%FA-04%8D%86&KGNO=203&FINO=889"
-            },
-            {
-                "title": "令和5年9月定例会 / 市議会TOP / 熊本県八代市",
-                "url": "https://www.city.yatsushiro.lg.jp/gikai/kiji00320732/index.html"
-            },
-            {
-                "title": "https://fureai-izumi.com/news/592/",
-                "url": "https://fureai-izumi.com/news/592/"
-            }
-        ],
-        "checked_on": "2026-01-01"
     },
     {
         "name": "道の駅 通潤橋",
