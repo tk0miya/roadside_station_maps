@@ -192,7 +192,7 @@
         "checked_on": "2026-10-21"
     },
     {
-        "name": "道の駅 ふるびら",
+        "name": "道の駅 ふるびらたらこミュージアム",
         "pref": "北海道",
         "city": "古平郡古平町",
         "kind": "新設",
@@ -481,7 +481,7 @@
         "checked_on": "2026-11-02"
     },
     {
-        "name": "道の駅 しらぬか恋問",
+        "name": "道の駅 しらぬか恋問館",
         "pref": "北海道",
         "city": "白糠郡白糠町",
         "kind": "再整備",
@@ -636,7 +636,7 @@
         "checked_on": "2026-01-01"
     },
     {
-        "name": "道の駅 やまだ",
+        "name": "道の駅 やまだ おいすた",
         "pref": "岩手県",
         "city": "下閉伊郡山田町",
         "kind": "移転",
@@ -662,7 +662,7 @@
                 "url": "https://www.thr.mlit.go.jp/sanriku/10_iji/miyakowest/news/20220927.pdf"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 のだ",
@@ -2925,7 +2925,7 @@
         "checked_on": "2026-11-12"
     },
     {
-        "name": "道の駅 美浜はまびより",
+        "name": "道の駅 若狭美浜はまびより",
         "pref": "福井県",
         "city": "三方郡美浜町",
         "kind": "新設",
@@ -2943,7 +2943,7 @@
                 "url": "https://urala.today/188790/"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 シーサイド高浜",
@@ -4847,7 +4847,28 @@
         "checked_on": "2026-01-01"
     },
     {
-        "name": "道の駅 ふれあいセンターいずみ",
+        "name": "道の駅 坂本",
+        "pref": "熊本県",
+        "city": "八代市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2027-07",
+        "lat": 32.4268559,
+        "lng": 130.6406661,
+        "urls": [
+            {
+                "title": "道の駅坂本の再整備に係る進捗について（令和7年3月）",
+                "url": "https://www.city.yatsushiro.lg.jp/kiji00323699/3_23699_134518_up_gkql0pe2.pdf"
+            },
+            {
+                "title": "道の駅坂本の再整備に係る進捗について / 熊本県八代市",
+                "url": "https://www.city.yatsushiro.lg.jp/kiji00323699/index.html"
+            }
+        ],
+        "checked_on": "2026-12-17"
+    },
+    {
+        "name": "道の駅 秘境の郷いずみ",
         "pref": "熊本県",
         "city": "八代市",
         "kind": "新設",
@@ -4872,28 +4893,7 @@
         "checked_on": "2026-12-28"
     },
     {
-        "name": "道の駅 坂本",
-        "pref": "熊本県",
-        "city": "八代市",
-        "kind": "再整備",
-        "status": "計画中",
-        "date": "2027-07",
-        "lat": 32.4268559,
-        "lng": 130.6406661,
-        "urls": [
-            {
-                "title": "道の駅坂本の再整備に係る進捗について（令和7年3月）",
-                "url": "https://www.city.yatsushiro.lg.jp/kiji00323699/3_23699_134518_up_gkql0pe2.pdf"
-            },
-            {
-                "title": "道の駅坂本の再整備に係る進捗について / 熊本県八代市",
-                "url": "https://www.city.yatsushiro.lg.jp/kiji00323699/index.html"
-            }
-        ],
-        "checked_on": "2026-12-17"
-    },
-    {
-        "name": "道の駅 あらお",
+        "name": "道の駅 ウェルネスあらお",
         "pref": "熊本県",
         "city": "荒尾市",
         "kind": "新設",
@@ -4915,7 +4915,7 @@
                 "url": "https://wellness-arao.com/"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 上天草さんぱーる",
@@ -5296,7 +5296,7 @@
         "checked_on": "2026-10-26"
     },
     {
-        "name": "道の駅 徳之島",
+        "name": "道の駅 とくのしま",
         "pref": "鹿児島県",
         "city": "大島郡徳之島町",
         "kind": "新設",
@@ -5314,7 +5314,7 @@
                 "url": "https://www.instagram.com/tokunoshima_furusato_2017/p/DBm92pDzPJh/?img_index=1"
             }
         ],
-        "checked_on": "2026-01-01"
+        "checked_on": "2026-12-28"
     },
     {
         "name": "道の駅 石垣市",
