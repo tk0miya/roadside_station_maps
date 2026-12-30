@@ -34,6 +34,27 @@
         "checked_on": "2026-12-17"
     },
     {
+        "name": "道の駅 サーモンパーク千歳",
+        "pref": "北海道",
+        "city": "千歳市",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2031年度",
+        "lat": 42.833788,
+        "lng": 141.65933,
+        "urls": [
+            {
+                "title": "千歳市サーモンパーク広場拡張へ　道の駅増改築検討、団体客受け入れ目指す",
+                "url": "https://www.hokkaido-np.co.jp/article/1425764/"
+            },
+            {
+                "title": "【千歳】道の駅サーモンパーク拡張を計画／飲食スペース増築や公園新設",
+                "url": "https://e-kensin.net/n/n1e60fa48110e"
+            }
+        ],
+        "checked_on": "2026-12-30"
+    },
+    {
         "name": "道の駅 YOU・遊・もり",
         "pref": "北海道",
         "city": "茅部郡森町",
@@ -128,6 +149,31 @@
             }
         ],
         "checked_on": "2026-12-21"
+    },
+    {
+        "name": "道の駅 名水の郷きょうごく",
+        "pref": "北海道",
+        "city": "虻田郡京極町",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "",
+        "lat": 42.8589072,
+        "lng": 140.8709024,
+        "urls": [
+            {
+                "title": "ふきだし再開発整備基本構想（令和7年8月策定）",
+                "url": "https://www.town-kyogoku.jp/site/chisou/1036.html"
+            },
+            {
+                "title": "ふきだし公園、周辺施設を改築　京極町が再開発構想案　道の駅など3区域／宿泊施設新設も",
+                "url": "https://www.hokkaido-np.co.jp/article/1191111/"
+            },
+            {
+                "title": "京極町地域価値創出グランドデザイン策定業務の公募型プロポーザルの実施について",
+                "url": "https://www.town-kyogoku.jp/site/chisou/4450.html"
+            }
+        ],
+        "checked_on": "2026-12-30"
     },
     {
         "name": "道の駅 かかしの郷 きょうわ",
@@ -301,7 +347,7 @@
         "city": "樺戸郡浦臼町",
         "kind": "再整備",
         "status": "計画中",
-        "date": "2028春",
+        "date": "2028-07末",
         "lat": 43.4501752,
         "lng": 141.8356403,
         "urls": [
@@ -312,9 +358,17 @@
             {
                 "title": "浦臼 道の駅つるぬま新装開業延期 2028年春から遅れる見通し",
                 "url": "https://www.hokkaido-np.co.jp/article/1365128/"
+            },
+            {
+                "title": "浦臼の「道の駅つるぬま」　28年7月末に新装オープンへ",
+                "url": "https://www.hokkaido-np.co.jp/article/1407954/"
+            },
+            {
+                "title": "【浦臼】道の駅つるぬま移転新築、27年5月に指名競争入札／主体など4分割で",
+                "url": "https://e-kensin.net/n/ncd6c4c2c7293"
             }
         ],
-        "checked_on": "2026-10-21"
+        "checked_on": "2026-12-30"
     },
     {
         "name": "道の駅 上富良野町",
@@ -395,6 +449,27 @@
             }
         ],
         "checked_on": "2026-10-26"
+    },
+    {
+        "name": "道の駅 むかわ四季の館",
+        "pref": "北海道",
+        "city": "勇払郡むかわ町",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "",
+        "lat": 42.5739733,
+        "lng": 141.9254643,
+        "urls": [
+            {
+                "title": "むかわ町復興拠点施設等整備事業Ⅱ鵡川地区エリアデザインを策定しました",
+                "url": "https://www.town.mukawa.lg.jp/5765.htm"
+            },
+            {
+                "title": "道の駅「むかわ」改修、物販・宿泊強化　鵡川地区再整備素案　布施旅館跡に新交流施設も",
+                "url": "https://www.hokkaido-np.co.jp/article/1247374/"
+            }
+        ],
+        "checked_on": "2026-12-30"
     },
     {
         "name": "道の駅 平取町",
@@ -502,6 +577,31 @@
         "checked_on": "2026-12-28"
     },
     {
+        "name": "道の駅 別海町",
+        "pref": "北海道",
+        "city": "野付郡別海町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "【別海】道の駅など新設／ふるさと交流館周辺の再生構想案",
+                "url": "https://e-kensin.net/n/nd69beadf1260"
+            },
+            {
+                "title": "令和7年第2回定例会 別海町議会会議録 第2号",
+                "url": "https://betsukai.jp/resources/output/contents/file/release/6679/76974/R7.2kaigiroku2.pdf"
+            },
+            {
+                "title": "【別海】2カ所目の道の駅新設へ、25年度内に構想策定／場所や経営など検討",
+                "url": "https://e-kensin.net/n/n947c389184f4"
+            }
+        ],
+        "checked_on": "2026-12-30"
+    },
+    {
         "name": "道の駅 むつ市",
         "pref": "青森県",
         "city": "むつ市",
@@ -542,6 +642,31 @@
             }
         ],
         "checked_on": "2026-11-02"
+    },
+    {
+        "name": "道の駅 いまべつ",
+        "pref": "青森県",
+        "city": "東津軽郡今別町",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "",
+        "lat": 41.145511,
+        "lng": 140.514335,
+        "urls": [
+            {
+                "title": "今別町 入札結果（令和8年9月1日）道の駅周辺再開発事業増改築工事基本設計業務委託",
+                "url": "https://www.town.imabetsu.lg.jp/gyousei/kouji/files/8-9-1kekka.pdf"
+            },
+            {
+                "title": "広報いまべつ 令和8年4月号「令和８年度 町の当初予算」",
+                "url": "https://www.town.imabetsu.lg.jp/gyousei/kouhou/files/741.pdf"
+            },
+            {
+                "title": "「道の駅いまべつ半島プラザアスクル再整備基本計画」を策定しました",
+                "url": "https://www.town.imabetsu.lg.jp/news/gyousei/2022-0316-1859-1.html"
+            }
+        ],
+        "checked_on": "2026-12-30"
     },
     {
         "name": "道の駅 もりおか渋民",
@@ -613,6 +738,31 @@
             }
         ],
         "checked_on": "2026-11-02"
+    },
+    {
+        "name": "道の駅 西和賀町",
+        "pref": "岩手県",
+        "city": "和賀郡西和賀町",
+        "kind": "新設",
+        "status": "計画中",
+        "date": "",
+        "lat": null,
+        "lng": null,
+        "urls": [
+            {
+                "title": "第3次西和賀町総合計画",
+                "url": "https://www.town.nishiwaga.lg.jp/material/files/group/1/keikakusyo.pdf"
+            },
+            {
+                "title": "広報西和賀 2027年1月号「令和9年 新春のあいさつ 暮らしを守り未来に挑戦」",
+                "url": "https://www.town.nishiwaga.lg.jp/material/files/group/24/nisiwaga_2027_01_web.pdf"
+            },
+            {
+                "title": "第３次西和賀町総合計画実施計画",
+                "url": "https://www.town.nishiwaga.lg.jp/material/files/group/1/R8jissikeikaku.pdf"
+            }
+        ],
+        "checked_on": "2026-12-30"
     },
     {
         "name": "道の駅 ふなこし",
@@ -874,6 +1024,23 @@
         "checked_on": "2026-11-09"
     },
     {
+        "name": "道の駅 村田",
+        "pref": "宮城県",
+        "city": "柴田郡村田町",
+        "kind": "再整備",
+        "status": "計画中",
+        "date": "2027",
+        "lat": 38.118639,
+        "lng": 140.717279,
+        "urls": [
+            {
+                "title": "官民連携事業の推進のための地方ブロックプラットフォーム「サウンディング」案件登録様式",
+                "url": "https://www.mlit.go.jp/sogoseisaku/kanminrenkei/content/001965889.pdf"
+            }
+        ],
+        "checked_on": "2026-12-30"
+    },
+    {
         "name": "道の駅 川崎町",
         "pref": "宮城県",
         "city": "柴田郡川崎町",
@@ -946,7 +1113,7 @@
         "city": "大仙市",
         "kind": "再整備",
         "status": "計画中",
-        "date": "2028",
+        "date": "2029秋",
         "lat": 39.5221473,
         "lng": 140.3767219,
         "urls": [
@@ -961,9 +1128,13 @@
             {
                 "title": "道の駅かみおか再整備事業基本設計業務委託に関する公募型プロポーザルの実施について",
                 "url": "https://www.city.daisen.lg.jp/archive/p20251021154808"
+            },
+            {
+                "title": "施設と駐車場を広く、物販や飲食を充実　大仙市・道の駅かみおか再整備",
+                "url": "https://www.sakigake.jp/news/article/20261210AK0088/"
             }
         ],
-        "checked_on": "2026-10-26"
+        "checked_on": "2026-12-30"
     },
     {
         "name": "道の駅 たかのす",
